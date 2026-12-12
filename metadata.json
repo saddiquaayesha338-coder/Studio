@@ -1,0 +1,6 @@
+{
+  "name": "DASOM — Seoul Skin & Colour",
+  "description": "Interactive Seoul skincare and colour boutique featuring a travertine sushi-belt counter, brushed chrome trays, curated rituals, and thermal beauty receipts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
